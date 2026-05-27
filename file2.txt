@@ -1,2 +1,1 @@
-rajat
-jain
+I am learning fs moduleI am adding new content in file2.txt

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h3>my name is <%=name%> I am learning node.js and I am from  <%=Branch%> Branch and I live in <%=city%></h3>
+   <p>
+    <ul>
+        <% skills.forEach(skill=>{%>
+            <li><%=skill%></li>
+        <%})%>
+    </ul>
+   </p>
+   <p>My teammates are following=>
+    <ol>
+       <%teammates.forEach(person=>{%>
+               <li><%=person%></li>
+        <%})%>
+    </ol>
+   </p>
+</body>
+</html>
